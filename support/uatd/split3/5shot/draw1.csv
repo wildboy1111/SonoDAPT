@@ -1,0 +1,51 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+724,467,00467.bmp,2,1,ball,base
+1343,692,00692.bmp,1,1,ball,base
+1478,760,00760.bmp,1,1,ball,base
+2770,1270,01270.bmp,3,1,ball,base
+9970,6326,06326.bmp,1,1,ball,base
+3826,1673,01673.bmp,1,2,circle cage,base
+8694,5611,05611.bmp,3,2,circle cage,base
+9280,5940,05940.bmp,3,2,circle cage,base
+9517,6072,06072.bmp,1,2,circle cage,base
+9807,6239,06239.bmp,3,2,circle cage,base
+4699,2219,02219.bmp,1,4,cylinder,base
+4770,2286,02286.bmp,1,4,cylinder,base
+7059,3993,03993.bmp,1,4,cylinder,base
+9165,5876,05876.bmp,1,4,cylinder,base
+10103,6399,06399.bmp,1,4,cylinder,base
+2518,1169,01169.bmp,3,6,metal bucket,base
+3483,1523,01523.bmp,2,6,metal bucket,base
+3609,1568,01568.bmp,1,6,metal bucket,base
+3684,1602,01602.bmp,1,6,metal bucket,base
+3689,1604,01604.bmp,2,6,metal bucket,base
+7302,4234,04234.bmp,1,7,plane,base
+7340,4272,04272.bmp,1,7,plane,base
+7558,4490,04490.bmp,1,7,plane,base
+7727,4657,04657.bmp,1,7,plane,base
+7879,4808,04808.bmp,1,7,plane,base
+7994,4923,04923.bmp,1,8,rov,base
+7998,4927,04927.bmp,1,8,rov,base
+8003,4932,04932.bmp,1,8,rov,base
+8076,5005,05005.bmp,1,8,rov,base
+8297,5226,05226.bmp,1,8,rov,base
+1308,677,00677.bmp,3,9,square cage,base
+5183,2614,02614.bmp,1,9,square cage,base
+8831,5682,05682.bmp,1,9,square cage,base
+11433,7134,07134.bmp,3,9,square cage,base
+12127,7512,07512.bmp,3,9,square cage,base
+4256,1943,01943.bmp,1,3,cube,novel
+5730,2995,02995.bmp,1,3,cube,novel
+6671,3748,03748.bmp,2,3,cube,novel
+7031,3976,03976.bmp,2,3,cube,novel
+10201,6454,06454.bmp,1,3,cube,novel
+704,457,00457.bmp,2,5,human body,novel
+751,480,00480.bmp,2,5,human body,novel
+10377,6554,06554.bmp,1,5,human body,novel
+11054,6927,06927.bmp,2,5,human body,novel
+11612,7227,07227.bmp,2,5,human body,novel
+3006,1361,01361.bmp,2,10,tyre,novel
+3078,1385,01385.bmp,2,10,tyre,novel
+3452,1513,01513.bmp,1,10,tyre,novel
+4006,1759,01759.bmp,2,10,tyre,novel
+9656,6156,06156.bmp,3,10,tyre,novel

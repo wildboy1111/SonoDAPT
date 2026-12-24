@@ -1,0 +1,31 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+3888,1701,01701.bmp,1,2,circle cage,base
+10289,6507,06507.bmp,3,2,circle cage,base
+11178,6996,06996.bmp,3,2,circle cage,base
+5245,2636,02636.bmp,2,3,cube,base
+6556,3643,03643.bmp,1,3,cube,base
+11580,7211,07211.bmp,1,3,cube,base
+4665,2202,02202.bmp,1,4,cylinder,base
+4741,2257,02257.bmp,1,4,cylinder,base
+9874,6275,06275.bmp,1,4,cylinder,base
+908,534,00534.bmp,3,5,human body,base
+10751,6765,06765.bmp,2,5,human body,base
+11599,7220,07220.bmp,1,5,human body,base
+2884,1308,01308.bmp,3,6,metal bucket,base
+2947,1329,01329.bmp,3,6,metal bucket,base
+3633,1579,01579.bmp,1,6,metal bucket,base
+8453,5382,05382.bmp,1,8,rov,base
+8525,5454,05454.bmp,1,8,rov,base
+8534,5463,05463.bmp,1,8,rov,base
+2574,1196,01196.bmp,2,10,tyre,base
+5309,2658,02658.bmp,1,10,tyre,base
+10037,6365,06365.bmp,1,10,tyre,base
+1621,831,00831.bmp,2,1,ball,novel
+2519,1170,01170.bmp,1,1,ball,novel
+10856,6823,06823.bmp,1,1,ball,novel
+7467,4399,04399.bmp,1,7,plane,novel
+7639,4569,04569.bmp,1,7,plane,novel
+7904,4833,04833.bmp,1,7,plane,novel
+1324,683,00683.bmp,1,9,square cage,novel
+9018,5786,05786.bmp,1,9,square cage,novel
+10273,6501,06501.bmp,2,9,square cage,novel

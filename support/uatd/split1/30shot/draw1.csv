@@ -1,0 +1,301 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+224,216,00216.bmp,1,1,ball,base
+391,299,00299.bmp,2,1,ball,base
+417,312,00312.bmp,2,1,ball,base
+441,324,00324.bmp,2,1,ball,base
+459,333,00333.bmp,2,1,ball,base
+724,467,00467.bmp,2,1,ball,base
+1084,593,00593.bmp,2,1,ball,base
+1187,628,00628.bmp,2,1,ball,base
+1343,692,00692.bmp,1,1,ball,base
+1478,760,00760.bmp,1,1,ball,base
+2300,1074,01074.bmp,2,1,ball,base
+2489,1153,01153.bmp,2,1,ball,base
+2770,1270,01270.bmp,3,1,ball,base
+2906,1316,01316.bmp,1,1,ball,base
+3550,1545,01545.bmp,3,1,ball,base
+4112,1812,01812.bmp,2,1,ball,base
+4354,2039,02039.bmp,2,1,ball,base
+6097,3336,03336.bmp,1,1,ball,base
+6215,3417,03417.bmp,1,1,ball,base
+6257,3441,03441.bmp,2,1,ball,base
+6468,3562,03562.bmp,1,1,ball,base
+8842,5687,05687.bmp,2,1,ball,base
+8945,5748,05748.bmp,1,1,ball,base
+9970,6326,06326.bmp,1,1,ball,base
+10276,6503,06503.bmp,2,1,ball,base
+10490,6618,06618.bmp,2,1,ball,base
+11036,6917,06917.bmp,2,1,ball,base
+11058,6930,06930.bmp,1,1,ball,base
+11596,7218,07218.bmp,2,1,ball,base
+11931,7409,07409.bmp,1,1,ball,base
+4175,1862,01862.bmp,1,3,cube,base
+4226,1913,01913.bmp,1,3,cube,base
+4256,1943,01943.bmp,1,3,cube,base
+4976,2493,02493.bmp,1,3,cube,base
+5147,2596,02596.bmp,1,3,cube,base
+5604,2869,02869.bmp,1,3,cube,base
+5620,2885,02885.bmp,1,3,cube,base
+5730,2995,02995.bmp,1,3,cube,base
+5739,3004,03004.bmp,1,3,cube,base
+5751,3016,03016.bmp,1,3,cube,base
+5788,3053,03053.bmp,1,3,cube,base
+5797,3062,03062.bmp,1,3,cube,base
+6038,3294,03294.bmp,2,3,cube,base
+6075,3324,03324.bmp,1,3,cube,base
+6344,3488,03488.bmp,2,3,cube,base
+6433,3543,03543.bmp,2,3,cube,base
+6671,3748,03748.bmp,2,3,cube,base
+6981,3949,03949.bmp,2,3,cube,base
+7031,3976,03976.bmp,2,3,cube,base
+7706,4636,04636.bmp,1,3,cube,base
+8835,5684,05684.bmp,1,3,cube,base
+9597,6120,06120.bmp,1,3,cube,base
+9653,6155,06155.bmp,1,3,cube,base
+9790,6229,06229.bmp,2,3,cube,base
+10201,6454,06454.bmp,1,3,cube,base
+10436,6588,06588.bmp,2,3,cube,base
+10630,6699,06699.bmp,1,3,cube,base
+10676,6726,06726.bmp,1,3,cube,base
+12012,7453,07453.bmp,1,3,cube,base
+12222,7566,07566.bmp,2,3,cube,base
+61,61,00061.bmp,1,5,human body,base
+71,71,00071.bmp,1,5,human body,base
+90,90,00090.bmp,1,5,human body,base
+178,178,00178.bmp,1,5,human body,base
+237,222,00222.bmp,2,5,human body,base
+464,336,00336.bmp,1,5,human body,base
+503,355,00355.bmp,2,5,human body,base
+812,500,00500.bmp,3,5,human body,base
+1056,584,00584.bmp,1,5,human body,base
+1177,625,00625.bmp,1,5,human body,base
+1209,635,00635.bmp,3,5,human body,base
+9199,5896,05896.bmp,1,5,human body,base
+9255,5927,05927.bmp,1,5,human body,base
+9296,5950,05950.bmp,1,5,human body,base
+9592,6117,06117.bmp,1,5,human body,base
+9810,6241,06241.bmp,1,5,human body,base
+9982,6334,06334.bmp,1,5,human body,base
+10395,6564,06564.bmp,3,5,human body,base
+10752,6766,06766.bmp,1,5,human body,base
+10866,6828,06828.bmp,1,5,human body,base
+10978,6887,06887.bmp,1,5,human body,base
+11097,6954,06954.bmp,1,5,human body,base
+11151,6983,06983.bmp,1,5,human body,base
+11190,7004,07004.bmp,1,5,human body,base
+11335,7084,07084.bmp,1,5,human body,base
+11577,7210,07210.bmp,1,5,human body,base
+11942,7415,07415.bmp,1,5,human body,base
+11952,7421,07421.bmp,1,5,human body,base
+11975,7432,07432.bmp,1,5,human body,base
+12168,7533,07533.bmp,1,5,human body,base
+2521,1170,01170.bmp,3,6,metal bucket,base
+2615,1215,01215.bmp,3,6,metal bucket,base
+2848,1296,01296.bmp,3,6,metal bucket,base
+2851,1297,01297.bmp,3,6,metal bucket,base
+2896,1312,01312.bmp,3,6,metal bucket,base
+2938,1326,01326.bmp,3,6,metal bucket,base
+2944,1328,01328.bmp,3,6,metal bucket,base
+2976,1348,01348.bmp,1,6,metal bucket,base
+3088,1388,01388.bmp,3,6,metal bucket,base
+3099,1392,01392.bmp,2,6,metal bucket,base
+3147,1408,01408.bmp,2,6,metal bucket,base
+3164,1414,01414.bmp,2,6,metal bucket,base
+3182,1420,01420.bmp,2,6,metal bucket,base
+3262,1448,01448.bmp,2,6,metal bucket,base
+3324,1470,01470.bmp,2,6,metal bucket,base
+3342,1476,01476.bmp,2,6,metal bucket,base
+3381,1489,01489.bmp,2,6,metal bucket,base
+3394,1493,01493.bmp,3,6,metal bucket,base
+3438,1508,01508.bmp,2,6,metal bucket,base
+3442,1509,01509.bmp,3,6,metal bucket,base
+3483,1523,01523.bmp,2,6,metal bucket,base
+3543,1543,01543.bmp,2,6,metal bucket,base
+3560,1549,01549.bmp,1,6,metal bucket,base
+3644,1585,01585.bmp,2,6,metal bucket,base
+3693,1606,01606.bmp,2,6,metal bucket,base
+3706,1613,01613.bmp,1,6,metal bucket,base
+10513,6631,06631.bmp,2,6,metal bucket,base
+10741,6761,06761.bmp,1,6,metal bucket,base
+11688,7268,07268.bmp,2,6,metal bucket,base
+11859,7368,07368.bmp,2,6,metal bucket,base
+7069,4001,04001.bmp,1,7,plane,base
+7096,4028,04028.bmp,1,7,plane,base
+7125,4057,04057.bmp,1,7,plane,base
+7200,4132,04132.bmp,1,7,plane,base
+7272,4204,04204.bmp,1,7,plane,base
+7278,4210,04210.bmp,1,7,plane,base
+7303,4235,04235.bmp,1,7,plane,base
+7407,4339,04339.bmp,1,7,plane,base
+7422,4354,04354.bmp,1,7,plane,base
+7433,4365,04365.bmp,1,7,plane,base
+7441,4373,04373.bmp,1,7,plane,base
+7508,4440,04440.bmp,1,7,plane,base
+7510,4442,04442.bmp,1,7,plane,base
+7523,4455,04455.bmp,1,7,plane,base
+7571,4503,04503.bmp,1,7,plane,base
+7596,4526,04526.bmp,1,7,plane,base
+7600,4530,04530.bmp,1,7,plane,base
+7620,4550,04550.bmp,1,7,plane,base
+7628,4558,04558.bmp,1,7,plane,base
+7635,4565,04565.bmp,1,7,plane,base
+7655,4585,04585.bmp,1,7,plane,base
+7657,4587,04587.bmp,1,7,plane,base
+7671,4601,04601.bmp,1,7,plane,base
+7678,4608,04608.bmp,1,7,plane,base
+7687,4617,04617.bmp,1,7,plane,base
+7743,4672,04672.bmp,2,7,plane,base
+7756,4685,04685.bmp,1,7,plane,base
+7767,4696,04696.bmp,1,7,plane,base
+7780,4709,04709.bmp,1,7,plane,base
+7903,4832,04832.bmp,1,7,plane,base
+1323,682,00682.bmp,3,9,square cage,base
+1330,685,00685.bmp,2,9,square cage,base
+1362,701,00701.bmp,2,9,square cage,base
+1441,741,00741.bmp,2,9,square cage,base
+1467,754,00754.bmp,2,9,square cage,base
+1483,762,00762.bmp,2,9,square cage,base
+1523,784,00784.bmp,1,9,square cage,base
+1686,853,00853.bmp,2,9,square cage,base
+1694,857,00857.bmp,2,9,square cage,base
+1889,927,00927.bmp,1,9,square cage,base
+1909,933,00933.bmp,3,9,square cage,base
+1951,947,00947.bmp,3,9,square cage,base
+1986,959,00959.bmp,3,9,square cage,base
+5012,2520,02520.bmp,1,9,square cage,base
+5210,2623,02623.bmp,1,9,square cage,base
+5212,2624,02624.bmp,1,9,square cage,base
+5311,2658,02658.bmp,3,9,square cage,base
+5430,2700,02700.bmp,1,9,square cage,base
+9059,5810,05810.bmp,3,9,square cage,base
+10014,6351,06351.bmp,3,9,square cage,base
+10032,6362,06362.bmp,2,9,square cage,base
+10547,6652,06652.bmp,3,9,square cage,base
+10565,6663,06663.bmp,2,9,square cage,base
+10733,6756,06756.bmp,3,9,square cage,base
+10992,6893,06893.bmp,3,9,square cage,base
+11093,6951,06951.bmp,3,9,square cage,base
+11234,7028,07028.bmp,1,9,square cage,base
+11323,7077,07077.bmp,3,9,square cage,base
+12022,7458,07458.bmp,3,9,square cage,base
+12214,7561,07561.bmp,3,9,square cage,base
+1772,887,00887.bmp,2,10,tyre,base
+1789,893,00893.bmp,1,10,tyre,base
+2105,1005,01005.bmp,1,10,tyre,base
+2373,1100,01100.bmp,2,10,tyre,base
+2426,1121,01121.bmp,2,10,tyre,base
+2610,1214,01214.bmp,1,10,tyre,base
+2661,1231,01231.bmp,2,10,tyre,base
+2667,1233,01233.bmp,2,10,tyre,base
+2772,1271,01271.bmp,2,10,tyre,base
+2793,1278,01278.bmp,2,10,tyre,base
+2922,1321,01321.bmp,2,10,tyre,base
+3044,1374,01374.bmp,1,10,tyre,base
+3220,1433,01433.bmp,1,10,tyre,base
+3229,1436,01436.bmp,1,10,tyre,base
+3258,1447,01447.bmp,1,10,tyre,base
+3347,1478,01478.bmp,1,10,tyre,base
+3457,1514,01514.bmp,3,10,tyre,base
+3482,1523,01523.bmp,1,10,tyre,base
+3599,1564,01564.bmp,1,10,tyre,base
+3899,1707,01707.bmp,1,10,tyre,base
+3997,1755,01755.bmp,1,10,tyre,base
+4001,1757,01757.bmp,1,10,tyre,base
+5236,2632,02632.bmp,3,10,tyre,base
+8805,5669,05669.bmp,3,10,tyre,base
+9057,5810,05810.bmp,1,10,tyre,base
+9550,6087,06087.bmp,3,10,tyre,base
+9965,6323,06323.bmp,1,10,tyre,base
+10484,6616,06616.bmp,1,10,tyre,base
+10943,6870,06870.bmp,1,10,tyre,base
+11540,7191,07191.bmp,2,10,tyre,base
+801,497,00497.bmp,1,2,circle cage,novel
+840,510,00510.bmp,1,2,circle cage,novel
+852,514,00514.bmp,1,2,circle cage,novel
+900,532,00532.bmp,1,2,circle cage,novel
+941,545,00545.bmp,3,2,circle cage,novel
+977,557,00557.bmp,3,2,circle cage,novel
+995,563,00563.bmp,3,2,circle cage,novel
+1143,613,00613.bmp,3,2,circle cage,novel
+1206,634,00634.bmp,3,2,circle cage,novel
+3722,1621,01621.bmp,1,2,circle cage,novel
+3726,1623,01623.bmp,1,2,circle cage,novel
+3832,1676,01676.bmp,1,2,circle cage,novel
+3848,1684,01684.bmp,1,2,circle cage,novel
+3854,1687,01687.bmp,1,2,circle cage,novel
+4540,2141,02141.bmp,2,2,circle cage,novel
+4558,2150,02150.bmp,2,2,circle cage,novel
+4566,2154,02154.bmp,2,2,circle cage,novel
+4588,2165,02165.bmp,2,2,circle cage,novel
+8803,5669,05669.bmp,1,2,circle cage,novel
+8818,5675,05675.bmp,2,2,circle cage,novel
+9100,5836,05836.bmp,3,2,circle cage,novel
+9230,5911,05911.bmp,2,2,circle cage,novel
+9283,5941,05941.bmp,3,2,circle cage,novel
+9899,6289,06289.bmp,3,2,circle cage,novel
+9977,6329,06329.bmp,3,2,circle cage,novel
+10096,6394,06394.bmp,3,2,circle cage,novel
+10289,6507,06507.bmp,3,2,circle cage,novel
+10727,6753,06753.bmp,3,2,circle cage,novel
+12059,7478,07478.bmp,1,2,circle cage,novel
+12064,7480,07480.bmp,1,2,circle cage,novel
+4650,2197,02197.bmp,1,4,cylinder,novel
+4675,2207,02207.bmp,1,4,cylinder,novel
+4677,2208,02208.bmp,1,4,cylinder,novel
+4712,2228,02228.bmp,1,4,cylinder,novel
+4775,2291,02291.bmp,1,4,cylinder,novel
+4780,2296,02296.bmp,1,4,cylinder,novel
+6604,3690,03690.bmp,1,4,cylinder,novel
+6609,3695,03695.bmp,1,4,cylinder,novel
+6631,3716,03716.bmp,1,4,cylinder,novel
+6647,3731,03731.bmp,1,4,cylinder,novel
+6682,3754,03754.bmp,1,4,cylinder,novel
+6695,3761,03761.bmp,1,4,cylinder,novel
+6700,3766,03766.bmp,1,4,cylinder,novel
+6713,3778,03778.bmp,1,4,cylinder,novel
+6761,3815,03815.bmp,1,4,cylinder,novel
+6830,3867,03867.bmp,1,4,cylinder,novel
+6865,3890,03890.bmp,1,4,cylinder,novel
+6928,3923,03923.bmp,1,4,cylinder,novel
+6932,3925,03925.bmp,1,4,cylinder,novel
+6974,3946,03946.bmp,1,4,cylinder,novel
+7036,3979,03979.bmp,2,4,cylinder,novel
+7059,3993,03993.bmp,1,4,cylinder,novel
+8854,5693,05693.bmp,1,4,cylinder,novel
+9006,5778,05778.bmp,1,4,cylinder,novel
+9165,5876,05876.bmp,1,4,cylinder,novel
+9523,6075,06075.bmp,1,4,cylinder,novel
+10151,6426,06426.bmp,1,4,cylinder,novel
+10252,6485,06485.bmp,1,4,cylinder,novel
+10314,6521,06521.bmp,1,4,cylinder,novel
+10374,6552,06552.bmp,3,4,cylinder,novel
+8013,4942,04942.bmp,1,8,rov,novel
+8038,4967,04967.bmp,1,8,rov,novel
+8058,4987,04987.bmp,1,8,rov,novel
+8070,4999,04999.bmp,1,8,rov,novel
+8088,5017,05017.bmp,1,8,rov,novel
+8108,5037,05037.bmp,1,8,rov,novel
+8142,5071,05071.bmp,1,8,rov,novel
+8145,5074,05074.bmp,1,8,rov,novel
+8190,5119,05119.bmp,1,8,rov,novel
+8212,5141,05141.bmp,1,8,rov,novel
+8233,5162,05162.bmp,1,8,rov,novel
+8244,5173,05173.bmp,1,8,rov,novel
+8246,5175,05175.bmp,1,8,rov,novel
+8270,5199,05199.bmp,1,8,rov,novel
+8312,5241,05241.bmp,1,8,rov,novel
+8318,5247,05247.bmp,1,8,rov,novel
+8319,5248,05248.bmp,1,8,rov,novel
+8320,5249,05249.bmp,1,8,rov,novel
+8324,5253,05253.bmp,1,8,rov,novel
+8348,5277,05277.bmp,1,8,rov,novel
+8360,5289,05289.bmp,1,8,rov,novel
+8411,5340,05340.bmp,1,8,rov,novel
+8468,5397,05397.bmp,1,8,rov,novel
+8490,5419,05419.bmp,1,8,rov,novel
+8517,5446,05446.bmp,1,8,rov,novel
+8519,5448,05448.bmp,1,8,rov,novel
+8523,5452,05452.bmp,1,8,rov,novel
+8532,5461,05461.bmp,1,8,rov,novel
+8586,5515,05515.bmp,1,8,rov,novel
+8662,5591,05591.bmp,1,8,rov,novel

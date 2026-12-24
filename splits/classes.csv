@@ -1,0 +1,41 @@
+dataset,split,category_id,category,role
+uatd,1,1,ball,base
+uatd,1,2,circle cage,novel
+uatd,1,3,cube,base
+uatd,1,4,cylinder,novel
+uatd,1,5,human body,base
+uatd,1,6,metal bucket,base
+uatd,1,7,plane,base
+uatd,1,8,rov,novel
+uatd,1,9,square cage,base
+uatd,1,10,tyre,base
+uatd,2,1,ball,novel
+uatd,2,2,circle cage,base
+uatd,2,3,cube,base
+uatd,2,4,cylinder,base
+uatd,2,5,human body,base
+uatd,2,6,metal bucket,base
+uatd,2,7,plane,novel
+uatd,2,8,rov,base
+uatd,2,9,square cage,novel
+uatd,2,10,tyre,base
+uatd,3,1,ball,base
+uatd,3,2,circle cage,base
+uatd,3,3,cube,novel
+uatd,3,4,cylinder,base
+uatd,3,5,human body,novel
+uatd,3,6,metal bucket,base
+uatd,3,7,plane,base
+uatd,3,8,rov,base
+uatd,3,9,square cage,base
+uatd,3,10,tyre,novel
+debris,1,1,Can,base
+debris,1,2,Chain,base
+debris,1,3,Drink-carton,base
+debris,1,4,Bottle,base
+debris,1,5,Valve,base
+debris,1,6,Shampoo-bottle,base
+debris,1,7,Tire,base
+debris,1,8,Propeller,novel
+debris,1,9,Standing-bottle,novel
+debris,1,10,Hook,novel

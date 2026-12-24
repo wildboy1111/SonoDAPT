@@ -1,0 +1,101 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+743,477,00477.bmp,1,1,ball,base
+1446,744,00744.bmp,1,1,ball,base
+2571,1195,01195.bmp,1,1,ball,base
+4034,1773,01773.bmp,2,1,ball,base
+6580,3666,03666.bmp,2,1,ball,base
+9642,6147,06147.bmp,2,1,ball,base
+10128,6412,06412.bmp,1,1,ball,base
+10294,6510,06510.bmp,2,1,ball,base
+10442,6591,06591.bmp,1,1,ball,base
+10740,6760,06760.bmp,2,1,ball,base
+4191,1878,01878.bmp,1,3,cube,base
+5628,2893,02893.bmp,1,3,cube,base
+5802,3067,03067.bmp,1,3,cube,base
+5905,3170,03170.bmp,1,3,cube,base
+9062,5812,05812.bmp,1,3,cube,base
+9080,5824,05824.bmp,1,3,cube,base
+10428,6584,06584.bmp,1,3,cube,base
+10566,6664,06664.bmp,1,3,cube,base
+10594,6678,06678.bmp,1,3,cube,base
+11624,7233,07233.bmp,1,3,cube,base
+32,32,00032.bmp,1,5,human body,base
+132,132,00132.bmp,1,5,human body,base
+410,309,00309.bmp,1,5,human body,base
+414,311,00311.bmp,1,5,human body,base
+446,327,00327.bmp,1,5,human body,base
+744,477,00477.bmp,2,5,human body,base
+9492,6058,06058.bmp,1,5,human body,base
+9696,6179,06179.bmp,1,5,human body,base
+10821,6805,06805.bmp,1,5,human body,base
+11358,7095,07095.bmp,1,5,human body,base
+2644,1225,01225.bmp,3,6,metal bucket,base
+2662,1231,01231.bmp,3,6,metal bucket,base
+2976,1348,01348.bmp,1,6,metal bucket,base
+3019,1365,01365.bmp,3,6,metal bucket,base
+3279,1455,01455.bmp,2,6,metal bucket,base
+3459,1515,01515.bmp,2,6,metal bucket,base
+3680,1600,01600.bmp,1,6,metal bucket,base
+3702,1611,01611.bmp,1,6,metal bucket,base
+9853,6265,06265.bmp,3,6,metal bucket,base
+10837,6812,06812.bmp,2,6,metal bucket,base
+7205,4137,04137.bmp,1,7,plane,base
+7464,4396,04396.bmp,1,7,plane,base
+7472,4404,04404.bmp,1,7,plane,base
+7539,4471,04471.bmp,1,7,plane,base
+7557,4489,04489.bmp,1,7,plane,base
+7694,4624,04624.bmp,1,7,plane,base
+7732,4662,04662.bmp,1,7,plane,base
+7872,4801,04801.bmp,1,7,plane,base
+7877,4806,04806.bmp,1,7,plane,base
+7886,4815,04815.bmp,1,7,plane,base
+1367,704,00704.bmp,1,9,square cage,base
+1498,771,00771.bmp,2,9,square cage,base
+1578,811,00811.bmp,2,9,square cage,base
+1794,894,00894.bmp,3,9,square cage,base
+1918,936,00936.bmp,3,9,square cage,base
+2223,1046,01046.bmp,3,9,square cage,base
+2421,1119,01119.bmp,2,9,square cage,base
+5085,2563,02563.bmp,1,9,square cage,base
+9035,5795,05795.bmp,3,9,square cage,base
+11418,7127,07127.bmp,3,9,square cage,base
+1821,903,00903.bmp,3,10,tyre,base
+3086,1388,01388.bmp,1,10,tyre,base
+3521,1536,01536.bmp,1,10,tyre,base
+3969,1741,01741.bmp,1,10,tyre,base
+4027,1770,01770.bmp,1,10,tyre,base
+5233,2631,02631.bmp,3,10,tyre,base
+5371,2678,02678.bmp,3,10,tyre,base
+8805,5669,05669.bmp,3,10,tyre,base
+10867,6829,06829.bmp,1,10,tyre,base
+11722,7292,07292.bmp,1,10,tyre,base
+1079,591,00591.bmp,3,2,circle cage,novel
+3732,1626,01626.bmp,1,2,circle cage,novel
+3831,1675,01675.bmp,2,2,circle cage,novel
+4501,2121,02121.bmp,2,2,circle cage,novel
+4600,2171,02171.bmp,2,2,circle cage,novel
+10277,6503,06503.bmp,3,2,circle cage,novel
+10598,6679,06679.bmp,3,2,circle cage,novel
+10671,6723,06723.bmp,3,2,circle cage,novel
+11471,7153,07153.bmp,3,2,circle cage,novel
+12081,7488,07488.bmp,3,2,circle cage,novel
+4738,2254,02254.bmp,1,4,cylinder,novel
+4742,2258,02258.bmp,1,4,cylinder,novel
+4764,2280,02280.bmp,1,4,cylinder,novel
+6598,3684,03684.bmp,1,4,cylinder,novel
+6789,3834,03834.bmp,1,4,cylinder,novel
+6841,3878,03878.bmp,1,4,cylinder,novel
+6968,3943,03943.bmp,1,4,cylinder,novel
+8927,5734,05734.bmp,1,4,cylinder,novel
+10020,6355,06355.bmp,1,4,cylinder,novel
+10048,6371,06371.bmp,1,4,cylinder,novel
+7992,4921,04921.bmp,1,8,rov,novel
+8017,4946,04946.bmp,1,8,rov,novel
+8018,4947,04947.bmp,1,8,rov,novel
+8093,5022,05022.bmp,1,8,rov,novel
+8126,5055,05055.bmp,1,8,rov,novel
+8272,5201,05201.bmp,1,8,rov,novel
+8397,5326,05326.bmp,1,8,rov,novel
+8409,5338,05338.bmp,1,8,rov,novel
+8591,5520,05520.bmp,1,8,rov,novel
+8601,5530,05530.bmp,1,8,rov,novel

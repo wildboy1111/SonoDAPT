@@ -1,0 +1,11 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+931,542,00542.bmp,2,2,circle cage,base
+4942,2458,02458.bmp,1,3,cube,base
+4760,2276,02276.bmp,1,4,cylinder,base
+9089,5830,05830.bmp,1,5,human body,base
+10101,6397,06397.bmp,3,6,metal bucket,base
+8145,5074,05074.bmp,1,8,rov,base
+3579,1557,01557.bmp,2,10,tyre,base
+2726,1256,01256.bmp,1,1,ball,novel
+7749,4678,04678.bmp,1,7,plane,novel
+1779,889,00889.bmp,3,9,square cage,novel

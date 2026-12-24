@@ -1,0 +1,11 @@
+annotation_id,image_id,file_name,xml_object_1based,category_id,category,role
+71,49,marine-debris-aris3k-1040.png,1,2,Chain,base
+228,153,marine-debris-aris3k-1134.png,2,3,Drink-carton,base
+500,337,marine-debris-aris3k-130.png,2,4,Bottle,base
+611,414,marine-debris-aris3k-137.png,3,5,Valve,base
+756,514,marine-debris-aris3k-146.png,3,8,Propeller,novel
+1359,904,marine-debris-aris3k-1810.png,3,9,Standing-bottle,novel
+1646,1083,marine-debris-aris3k-291.png,2,1,Can,base
+2035,1349,marine-debris-aris3k-530.png,1,10,Hook,novel
+2198,1456,marine-debris-aris3k-627.png,3,6,Shampoo-bottle,base
+2434,1605,marine-debris-aris3k-761.png,3,7,Tire,base
